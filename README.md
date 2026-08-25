@@ -19,7 +19,7 @@
 
 ```bash
 git clone https://github.com/erfan-itachi/Power_Outage_Notifier.git
-cd power-outage-notifier
+cd power_outage_notifier
 pip install -r requirements.txt
 ```
 
